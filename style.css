@@ -1,0 +1,214 @@
+/* RESET */
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+/* BODY */
+body{
+font-family:'Poppins',sans-serif;
+min-height:100vh;
+padding:40px;
+color:white;
+
+/* animated gradient */
+background:linear-gradient(-45deg,#0f2027,#203a43,#2c5364,#4facfe);
+background-size:400% 400%;
+animation:gradientMove 15s ease infinite;
+}
+
+/* BACKGROUND ANIMATION */
+@keyframes gradientMove{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+/* CONTAINER */
+.container{
+max-width:1000px;
+margin:auto;
+padding:40px;
+
+background:rgba(255,255,255,0.08);
+backdrop-filter:blur(20px);
+
+border-radius:25px;
+
+box-shadow:
+0 0 40px rgba(0,0,0,0.6),
+0 0 80px rgba(0,0,0,0.3);
+}
+
+/* HEADER */
+header{
+text-align:center;
+margin-bottom:40px;
+}
+
+/* GRADIENT TEXT */
+header h1{
+font-size:42px;
+font-weight:700;
+
+background:linear-gradient(90deg,#00f2fe,#4facfe,#43e97b);
+}
+
+/* FOTO PROFIL */
+img{
+display:block;
+margin:25px auto;
+
+border-radius:50%;
+border:5px solid rgba(255,255,255,0.8);
+
+box-shadow:
+0 0 25px #00f2fe,
+0 0 50px #4facfe;
+
+transition:0.5s;
+}
+
+img:hover{
+transform:scale(1.12) rotate(5deg);
+}
+
+/* CARD SECTION */
+section{
+background:rgba(255,255,255,0.12);
+padding:25px;
+border-radius:15px;
+margin-bottom:20px;
+
+border:1px solid rgba(255,255,255,0.2);
+
+transition:0.35s;
+}
+
+section:hover{
+
+transform:translateY(-10px);
+
+box-shadow:
+0 15px 40px rgba(0,0,0,0.5),
+0 0 20px #4facfe;
+
+}
+
+/* TITLE */
+h2{
+margin-bottom:10px;
+
+font-weight:600;
+
+color:#fff;
+
+border-left:6px solid #4facfe;
+
+padding-left:10px;
+}
+
+/* TEXT */
+p{
+line-height:1.8;
+opacity:0.9;
+}
+
+/* LIST */
+ul,ol{
+margin-left:20px;
+}
+
+li{
+margin-bottom:8px;
+transition:0.3s;
+}
+
+li:hover{
+transform:translateX(8px);
+color:#4facfe;
+}
+
+/* LINK */
+a{
+color:#00f2fe;
+text-decoration:none;
+font-weight:500;
+}
+
+a:hover{
+text-shadow:0 0 10px #00f2fe;
+color:white;
+}
+
+/* SKILL BAR */
+.skill{
+margin-top:15px;
+}
+
+.skill-name{
+margin-bottom:5px;
+}
+
+.skill-bar{
+height:10px;
+background:#333;
+border-radius:20px;
+overflow:hidden;
+}
+
+.skill-fill{
+
+height:100%;
+
+background:linear-gradient(90deg,#00f2fe,#4facfe,#43e97b);
+
+border-radius:20px;
+
+animation:loadSkill 2s ease;
+}
+
+/* SKILL ANIMATION */
+@keyframes loadSkill{
+
+0%{
+width:0;
+}
+
+}
+
+/* FOOTER */
+footer{
+text-align:center;
+margin-top:25px;
+font-size:14px;
+opacity:0.8;
+}
+
+/* HR */
+hr{
+border:none;
+height:2px;
+background:linear-gradient(to right,#00f2fe,#4facfe);
+margin:20px 0;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+
+.container{
+padding:25px;
+}
+
+header h1{
+font-size:30px;
+}
+
+img{
+width:150px;
+height:150px;
+}
+
+}
